@@ -16,7 +16,7 @@
 
 ## Login Credentials
 
-- **Admin:** admin@jobscreen.com / admin123
+- **Admin:** 
 - **Regular User:** Sign up with email/password or Google
 
 ## Quick Start
